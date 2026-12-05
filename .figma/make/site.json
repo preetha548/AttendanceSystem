@@ -1,0 +1,10 @@
+{
+  "description": "Track employee attendance, work hours, and absences from anywhere with a cloud-based system that simplifies workforce management for businesses.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
